@@ -717,28 +717,31 @@
     border-radius: 8px;
 }
 
-.pricing-btn-primary {
+.pricing-btn {
     border: none;
+    border-radius: 6px;
+   color: #4C4C4C;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 24px;
+    cursor: pointer;
+    background-color: var(--light-border);
+}
+.pricing-btn.active{
     background-color: var(--nav-light-color);
-    border-radius: 6px;
     color: white;
-    font-size: 18px;
-    font-weight: 600;
-    padding: 10px 24px;
-    cursor: pointer;
 }
+/* .pricing-btn-secondary:active{
+    background-color: var(--nav-light-color);
 
-.pricing-btn-secondary {
-    border: none;
-    background-color: transparent;
-    cursor: pointer;
-    border-radius: 6px;
-    color: #4C4C4C;
-    font-size: 18px;
-    font-weight: 600;
-    padding: 10px 24px;
-}
+} */
+ .pricing-cards-container {
+    display: none;
+ }
 
+ .pricing-cards-container.active {
+    display: flex;
+ }
 
 .footer-container {
     background-color: var(--primary-color);

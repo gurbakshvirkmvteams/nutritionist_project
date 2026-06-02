@@ -404,11 +404,11 @@
 
 
         <div class="pricing-btn-container">
-            <button class="pricing-btn-primary" id="monthlyBtn">Monthly</button>
-            <button class="pricing-btn-secondary" id="yearlyBtn">Yearly</button>
+            <button class="pricing-btn active" id="monthlyBtn" data-tab="monthly">Monthly</button>
+            <button class="pricing-btn" id="yearlyBtn" data-tab="yearly">Yearly</button>
         </div>
         <p>Save 50% on Yearly</p>
-        <div class="pricing-cards-container" id="monthlyCards">
+        <div class="pricing-cards-container active" id="monthlyCards" data-tab="monthly">
             <div class="pricing-card">
                 <div class="pricing-card-section-top">
                     <h1>Basic Plan</h1>
@@ -470,7 +470,7 @@
             </div>
         </div>
 
-        <div class="pricing-cards-container pricing-display" id="yearlyCards">
+        <div class="pricing-cards-container" id="yearlyCards" data-tab="yearly">
             <div class="pricing-card">
                 <div class="pricing-card-section-top">
                     <h1>Basic Plan</h1>
@@ -596,11 +596,32 @@
         const sidemain = document.getElementById('sidebarmain');
         const hamburgerbtn = document.getElementById('hamburger');
         const goToTopBtn = document.getElementById('goToTopBtn');
-        const monthlyCards = document.getElementById('monthlyCards');
-        const yearlyCards = document.getElementById('yearlyCards');
-        const yearlyBtn = document.getElementById('yearlyBtn');
-        const monthlyBtn = document.getElementById('monthlyBtn');
+        const tabButtons = document.querySelectorAll(".pricing-btn");
+        const tabContents = document.querySelectorAll(".pricing-cards-container");
 
+        const removeActiveClassBtn = () => {
+            tabButtons.forEach((tabBtn) => {
+                tabBtn.classList.remove("active")
+            })
+        }
+
+        tabButtons.forEach((tab) => {
+            tab.addEventListener("click", () => {
+                removeActiveClassBtn();
+                const targetTab = tab.getAttribute("data-tab");
+                tab.classList.add("active")
+                tabContents.forEach((tabContent) => {
+                    const targetContent = tabContent.getAttribute("data-tab")
+                    if (targetTab === targetContent) {
+                        tabContent.classList.add("active")
+                    }
+                    else {
+                        tabContent.classList.remove("active")
+                    }
+                })
+
+            });
+        });
 
         hamburgerbtn.addEventListener('click', () => {
             sidemain.classList.toggle('navslide');
@@ -610,23 +631,12 @@
             sidemain.classList.toggle('navslide');
         })
 
-        yearlyBtn.addEventListener('click', ()=>{
-            yearlyCards.classList.toggle('pricing-display')
-            monthlyCards.classList.toggle('pricing-display')
-
-        })
-         monthlyBtn.addEventListener('click', ()=>{
-            yearlyCards.classList.toggle('pricing-display')
-            monthlyCards.classList.toggle('pricing-display')
-
-        })
         goToTopBtn.addEventListener('click', () => {
             window.scrollTo({
                 top: 0,
                 behavior: "smooth"
             })
         })
-
 
         const swiper = new Swiper('.swiper', {
             direction: 'horizontal',
