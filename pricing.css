@@ -1,0 +1,382 @@
+:root {
+    --primary-color: #1A3129;
+    --button-bg: #CBEA7B;
+    --background-color: #FAFDF2;
+    --secondary-bgcolor: #F6FBE9;
+    --border-color: #E5F5BD;
+    --dark-border: #2C5446;
+    --light-border: #EEF8D3;
+    --nav-light-color: #234338;
+    --dark-text-color: #468671;
+    --ptext-color: #333333;
+    --section-heading-color: #262626;
+    --section-subheading-color: #333333;
+    --card-border-color: #DCF1A7;
+}
+
+button {
+    cursor: pointer;
+}
+
+.faq-p {
+    display: none;
+}
+
+.question.active p {
+    display: initial;
+}
+
+.pricing-hero {
+    width: 100%;
+    background-image: url('assets/pricingherobg.svg');
+    object-fit: cover;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    gap: 80px;
+    background-color: var(--secondary-bgcolor);
+    padding-top: 100px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.pricing-subhero {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.pricing-subhero .section-subheading{
+    text-align: center;
+}
+.faq-section-top .section-subheading{
+    text-align: center;
+}
+.pricing-page-wrapper {
+    padding: 100px 160px 0 160px;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pricing-card-section {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.pricing-card-section-top-p {
+    padding-top: 10px;
+    text-align: center;
+}
+
+.pricing-card-body {
+    background-color: #EEF8D3;
+    border-radius: 10px;
+    border: 1px solid var(--card-border-color);
+
+}
+
+.pricing-page-cards-wrapper .pricing-card {
+    height: max-content;
+}
+
+.pricing-card-body .section-subheading {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--card-border-color);
+    text-align: left;
+}
+
+.pricing-page-cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.pricing-card-section-top
+.pricing-card-subbody {
+    color: white;
+    border-radius: 8px;
+    padding: 20px 24px;
+    /* border-bottom: 1px solid var(--card-border-color); */
+    background-color: var(--nav-light-color);
+}
+
+.pricing-card-subbody .section-subheading {
+    color: white;
+}
+
+.pricing-features {
+    width: 100%;
+}
+
+.pricing-features table {
+    width: 100%;
+    padding: 50px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background-color: var(--secondary-bgcolor);
+}
+
+.t-heading {
+    background-color: var(--nav-light-color);
+    color: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.table-headings th {
+    padding: 0 20px;
+    border-right: 1px solid var(--card-border-color);
+
+}
+
+.tablerow td {
+    text-align: center;
+    /* background-color: red;/ */
+    padding: 50px 30px;
+    border-bottom: 1px solid var(--card-border-color);
+    border-right: 1px solid var(--card-border-color);
+}
+
+.tablerow td:last-child,
+.table-headings th:last-child {
+    border-right: none;
+}
+
+.tablerow:last-child td {
+    border-bottom: none;
+}
+
+.tablerow td p {
+    text-align: left;
+    font-size: 20px;
+}
+
+.tablerow td img {
+    height: 30px;
+    width: 30px;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: var(--button-bg);
+}
+
+.faq-section {
+    width: 100%;
+}
+
+.faq-section-top {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq-section-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.faq-section-top .section-subheading {
+    max-width: 996px;
+}
+
+.faq-section-bottom-left {
+    max-width: 1028px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: left; */
+    text-align: left;
+    padding: 20px;
+    background-color: var(--secondary-bgcolor);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.question:last-child {
+    border-bottom: none;
+}
+
+.question div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.question div h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.expand-icon {
+    background-color: var(--nav-light-color);
+    height: 44px;
+    width: 44px;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.faq-section-bottom-right {
+    max-width: 518px;
+    max-width: 100%;
+    background-color: var(--secondary-bgcolor);
+    border: 1px solid var(--border-color);
+    padding: 80px 30px;
+    height: max-content;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+}
+
+.faq-section {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding-bottom: 150px;
+}
+
+.faq-section-bottom-texts-heading {
+    font-size: 34px;
+    font-weight: 500;
+}
+
+.questions-btn {
+    max-width: 178px;
+    font-size: 16px;
+}
+
+@media (max-width:1440px) {
+    .pricing-features {
+        width: 100%;
+        overflow: auto;
+    }
+
+    .table-headings th {
+        padding: 0 16px;
+    }
+
+    .t-heading {
+        background-color: var(--nav-light-color);
+        color: white;
+        padding: 16px 24px;
+        border-radius: 8px;
+        text-align: left;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .tablerow td {
+        text-align: center;
+        padding: 40px 24px;
+        border-bottom: 1px solid var(--card-border-color);
+        border-right: 1px solid var(--card-border-color);
+    }
+
+    .tablerow td p {
+        text-align: left;
+        font-size: 18px;
+    }
+
+    .tablerow td img {
+        height: 24px;
+        width: 24px;
+        padding: 6px;
+        border-radius: 6px;
+        background-color: var(--button-bg);
+    }
+    .pricing-features table {
+        padding: 30px;
+
+    }
+    .pricing-page-wrapper {
+        padding: 80px 80px 0 80px;
+        text-align: center;
+    }
+    .pricing-hero {
+        max-width: 1280px;
+        padding: 60px;
+        gap: 40px;
+        padding-top: 100px;
+    }
+    .pricing-subhero .section-subheading {
+        max-width: 100%;
+    }
+    .pricing-subhero {
+        gap: 20px;
+    }
+    .faq-section-bottom-texts-heading {
+        font-size: 26px;
+        font-weight: 500;
+    }
+    .faq-section {
+        padding-bottom: 100px;
+    }
+}
+
+@media (max-width:920px) {
+    .pricing-features table {
+        min-width: 800px;
+        width: 100%;
+    }
+    .pricing-page-cards-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .t-heading {
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+}
+
+@media (max-width:768px) {
+    .faq-section-bottom {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 50px;
+    }
+
+    .pricing-page-cards-wrapper {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+@media (max-width:576px) {
+    .pricing-page-wrapper {
+        padding: 50px 16px 0 16px;
+        text-align: center;
+    }
+
+    .pricing-hero {
+        max-width: 1280px;
+        padding: 30px;
+        gap: 20px;
+        padding-top: 30px;
+    }
+
+
+
+    .faq-section-bottom {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 50px;
+    }
+}
