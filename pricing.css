@@ -14,6 +14,10 @@
     --card-border-color: #DCF1A7;
 }
 
+.pricing-page-wrapper.pricing-top {
+    padding-top: 100px;
+}
+
 button {
     cursor: pointer;
 }
@@ -38,7 +42,6 @@ button {
     padding: 100px;
     gap: 80px;
     background-color: var(--secondary-bgcolor);
-    padding-top: 100px;
     border-radius: 12px;
     border: 1px solid var(--border-color);
 }
@@ -48,24 +51,37 @@ button {
     flex-direction: column;
     gap: 30px;
 }
-.pricing-subhero .section-subheading{
+
+.pricing-subhero .section-subheading {
     text-align: center;
 }
-.faq-section-top .section-subheading{
+
+.faq-section-top .section-subheading {
     text-align: center;
 }
+
 .pricing-page-wrapper {
-    padding: 100px 160px 0 160px;
-    /* text-align: center; */
+    /* padding: 100px 160px 0 160px; */
+    padding: 50px 10px 50px 10px;
+    max-width: 1596px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin: 0 auto;
 }
 
 .pricing-card-section {
     display: flex;
     flex-direction: column;
     gap: 50px;
+}
+
+.pricing-page-cards-wrapper.pricing-cards-container {
+    display: none;
+}
+
+.pricing-cards-container.active {
+    display: grid;
 }
 
 .pricing-card-section-top-p {
@@ -77,7 +93,6 @@ button {
     background-color: #EEF8D3;
     border-radius: 10px;
     border: 1px solid var(--card-border-color);
-
 }
 
 .pricing-page-cards-wrapper .pricing-card {
@@ -94,29 +109,48 @@ button {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
 }
-.pricing-card-section-top
-.pricing-card-subbody {
+
+.pricing-card-section-top .pricing-card-subbody {
     color: white;
     border-radius: 8px;
     padding: 20px 24px;
-    /* border-bottom: 1px solid var(--card-border-color); */
     background-color: var(--nav-light-color);
 }
 
 .pricing-card-subbody .section-subheading {
     color: white;
+    background-color: var(--nav-light-color);
+    padding: 20px 24px;
+    border-radius: 8px;
 }
 
 .pricing-features {
     width: 100%;
 }
 
+.pricing-features-wrapper {
+    width: 100%;
+    overflow: auto;
+    background-color: var(--secondary-bgcolor);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    padding: 5px;
+    padding-bottom: 10px;
+}
+
+.pricing-features::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+.pricing-features::-webkit-scrollbar-thumb {
+    background-color: var(--button-bg);
+    border-radius: 14px;
+}
+
 .pricing-features table {
     width: 100%;
-    padding: 50px;
-    border: 1px solid var(--border-color);
-    border-radius: 12px;
-    background-color: var(--secondary-bgcolor);
+    padding: 45px;
 }
 
 .t-heading {
@@ -132,12 +166,10 @@ button {
 .table-headings th {
     padding: 0 20px;
     border-right: 1px solid var(--card-border-color);
-
 }
 
 .tablerow td {
     text-align: center;
-    /* background-color: red;/ */
     padding: 50px 30px;
     border-bottom: 1px solid var(--card-border-color);
     border-right: 1px solid var(--card-border-color);
@@ -176,9 +208,10 @@ button {
 }
 
 .faq-section-bottom {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 50px;
+    width: 100%;
 }
 
 .faq-section-top .section-subheading {
@@ -190,12 +223,12 @@ button {
     width: 100%;
     display: flex;
     flex-direction: column;
-    /* align-items: left; */
     text-align: left;
     padding: 20px;
     background-color: var(--secondary-bgcolor);
     border: 1px solid var(--border-color);
     border-radius: 12px;
+    grid-column: span 2;
 }
 
 .question {
@@ -278,6 +311,7 @@ button {
         text-align: left;
         font-size: 20px;
         font-weight: 500;
+        text-wrap: nowrap;
     }
 
     .tablerow td {
@@ -299,30 +333,36 @@ button {
         border-radius: 6px;
         background-color: var(--button-bg);
     }
+
     .pricing-features table {
         padding: 30px;
-
     }
+
     .pricing-page-wrapper {
-        padding: 80px 80px 0 80px;
+        padding: 50px 20px 50px 20px;
         text-align: center;
     }
+
     .pricing-hero {
         max-width: 1280px;
         padding: 60px;
         gap: 40px;
         padding-top: 100px;
     }
+
     .pricing-subhero .section-subheading {
         max-width: 100%;
     }
+
     .pricing-subhero {
         gap: 20px;
     }
+
     .faq-section-bottom-texts-heading {
         font-size: 26px;
         font-weight: 500;
     }
+
     .faq-section {
         padding-bottom: 100px;
     }
@@ -333,22 +373,30 @@ button {
         min-width: 800px;
         width: 100%;
     }
+
     .pricing-page-cards-wrapper {
         grid-template-columns: repeat(2, 1fr);
     }
+
     .t-heading {
         font-size: 18px;
         font-weight: 500;
     }
-
 }
 
 @media (max-width:768px) {
+    .pricing-features table {
+        padding: 25px;
+    }
+
     .faq-section-bottom {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
         gap: 50px;
+    }
+
+    .faq-section-bottom-left {
+        grid-column: span 1;
     }
 
     .pricing-page-cards-wrapper {
@@ -357,8 +405,11 @@ button {
     }
 }
 
-
 @media (max-width:576px) {
+    .t-heading {
+        text-wrap: nowrap;
+    }
+
     .pricing-page-wrapper {
         padding: 50px 16px 0 16px;
         text-align: center;
@@ -370,8 +421,6 @@ button {
         gap: 20px;
         padding-top: 30px;
     }
-
-
 
     .faq-section-bottom {
         display: flex;

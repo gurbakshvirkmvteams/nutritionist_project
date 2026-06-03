@@ -18,7 +18,7 @@
 
 <body class="main-backgound pricing-page">
     <header>
-        <nav class="navbar">
+        <section class="navbar">
             <div class="uppernav-section">
                 <!-- abstract designs fo mobile navbar  -->
                 <div><img src="assets/Abstract Design.svg" alt="Abstract-design" class="mobile-abstract-design"></div>
@@ -33,7 +33,7 @@
                     <div><img src="assets/Abstract Design.svg" alt="Abstract-design" class="abstract-design"></div>
                 </div>
             </div>
-            <div class="main-nav-section">
+            <nav class="main-nav-section">
                 <a href="index.html" class="nav-logo"><img src="assets/Frame 2608168.svg" alt="Nutritionist Logo"><img
                         src="assets/Nutritionist.svg" alt="Nutritionist"></a>
                 <ul class="desktop-navlist">
@@ -42,11 +42,11 @@
                     <li><a href="">Team</a></li>
                     <li><a href="">Process</a></li>
                     <li><a href="pricing.html">Pricing</a></li>
-                    <li><a href="">Blog</a></li>
+                    <li><a href="blog.html">Blog</a></li>
                     <li><Button class="nav-button">Contact Us</Button></li>
                 </ul>
                 <div class="hamburger" id="hamburger"><img src="assets/hamburger.svg" alt="sidebar button"></div>
-            </div>
+            </nav>
 
             <!-- mobile sidebar  -->
             <aside class="nav-sidebar" id="sidebarmain">
@@ -72,354 +72,491 @@
                         <li><a href="">Team</a></li>
                         <li><a href="">Process</a></li>
                         <li><a href="pricing.html">Pricing</a></li>
-                        <li><a href="">Blog</a></li>
+                        <li><a href="blog.html">Blog</a></li>
                         <li><Button class="nav-button">Contact Us</Button></li>
                     </ul>
                 </div>
             </aside>
-        </nav>
+        </section>
     </header>
-    <section class="pricing-page-wrapper">
-        <div class="pricing-hero">
-            <div class="pricing-hero-icon"><img src="assets/pricingheroicon.svg" alt="pricing hero icon"></div>
-            <div class="pricing-subhero">
-                <div class="section-heading">Our Pricing</div>
-                <div class="section-subheading">At Nutritionist, we offer flexible pricing options to accommodate your
-                    unique
-                    requirements and budget. Our
-                    goal is to provide you with exceptional personalized nutrition coaching that is accessible and
-                    tailored
+    <!-- main  -->
+    <section class="main">
+        <!-- pricing hero  -->
+        <section class="pricing-page-wrapper pricing-top">
+            <div class="pricing-hero">
+                <div class="pricing-hero-icon"><img src="assets/pricingheroicon.svg" alt="pricing hero icon"></div>
+                <div class="pricing-subhero">
+                    <div class="section-heading">Our Pricing</div>
+                    <div class="section-subheading">At Nutritionist, we offer flexible pricing options to accommodate
+                        your
+                        unique
+                        requirements and budget. Our
+                        goal is to provide you with exceptional personalized nutrition coaching that is accessible and
+                        tailored
+                        to
+                        your needs. Choose from our three plans below and take the first step towards a healthier
+                        lifestyle
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- pricing plans section  -->
+        <section class="pricing-card-section pricing-page-wrapper">
+            <div class="pricing-card-section-top">
+                <div class="pricing-btn-container">
+                    <button class="pricing-btn active" id="monthlyBtn" data-tab="monthly">Monthly</button>
+                    <button class="pricing-btn" id="yearlyBtn" data-tab="yearly">Yearly</button>
+                </div>
+                <div class="pricing-card-section-top-p">Save 50% on Yearly</div>
+            </div>
+            <!-- monthly cards  -->
+            <div class="pricing-page-cards-wrapper pricing-cards-container active" id="monthlyCards" data-tab="monthly">
+                <div class="pricing-card">
+                    <div class="pricing-card-section-top">
+                        <h1>Basic Plan</h1>
+                        <p class="parastyle">Up to 50% off on Yearly Plan</p>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div>
+                            <p class="section-subheading">Personalized nutrition plan tailored to your goals and dietary
+                                preferences.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Access to our mobile app for convenient meal tracking and
+                                progress
+                                monitoring.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Email support to address your questions and concerns.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Regular check-ins with a dedicated nutritionist to review your
+                                progress and provide guidance.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card-section-bottom">
+
+                        <div class="pricing-card-section-bottom-pricing">
+                            <h2>$49</h2>
+                            <p class="parastyle">/month</p>
+                        </div>
+                        <button class="pricing-card-button">Choose Plan</button>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card-section-top">
+                        <h1>Premium Plan</h1>
+                        <p class="parastyle">Up to 50% off on Yearly Plan</p>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div>
+                            <p class="section-subheading">All the features included in the Basic Plan.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">One-on-one video consultations with your dedicated
+                                nutritionist
+                                for more personalized guidance and support.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Recipe recommendations and meal planning assistance.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Priority email support for quicker responses to your
+                                inquiries.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Educational resources and guides to deepen your understanding
+                                of
+                                nutrition and healthy habits.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card-section-bottom">
+
+                        <div class="pricing-card-section-bottom-pricing">
+                            <h2>$79</h2>
+                            <p class="parastyle">/month</p>
+                        </div>
+                        <button class="pricing-card-button">Choose Plan</button>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card-section-top">
+                        <h1>Ultimate Plan</h1>
+                        <p class="parastyle">Up to 50% off on Yearly Plan</p>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div>
+                            <p class="section-subheading">All the features included in the Plus Plan.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Unlimited access to video consultations with your dedicated
+                                nutritionist for ongoing support and accountability.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Advanced progress tracking tools to monitor your weight, body
+                                measurements, and fitness goals.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Customized meal plans and recipe suggestions based on your
+                                preferences and nutritional needs.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Priority email and phone support for immediate assistance.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card-subbody section-subheading">
+                        <p class="section-subheading">The Premium Plan is designed for individuals who are committed to
+                            achieving significant results
+                            and require the highest level of support and personalization.</p>
+                    </div>
+                    <div class="pricing-card-section-bottom">
+
+                        <div class="pricing-card-section-bottom-pricing">
+                            <h2>$99</h2>
+                            <p class="parastyle">/month</p>
+                        </div>
+                        <button class="pricing-card-button">Choose Plan</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- yearly cards  -->
+            <div class="pricing-page-cards-wrapper pricing-cards-container" id="yearlyCards" data-tab="yearly">
+                <div class="pricing-card">
+                    <div class="pricing-card-section-top">
+                        <h1>Basic Plan</h1>
+                        <p class="parastyle">Now 50% off on Yearly Plan</p>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div>
+                            <p class="section-subheading">Personalized nutrition plan tailored to your goals and dietary
+                                preferences.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Access to our mobile app for convenient meal tracking and
+                                progress
+                                monitoring.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Email support to address your questions and concerns.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Regular check-ins with a dedicated nutritionist to review your
+                                progress and provide guidance.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card-section-bottom">
+
+                        <div class="pricing-card-section-bottom-pricing">
+                            <h2>$294</h2>
+                            <p class="parastyle">/year</p>
+                        </div>
+                        <button class="pricing-card-button">Choose Plan</button>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card-section-top">
+                        <h1>Premium Plan</h1>
+                        <p class="parastyle">Now 50% off on Yearly Plan</p>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div>
+                            <p class="section-subheading">All the features included in the Basic Plan.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">One-on-one video consultations with your dedicated
+                                nutritionist
+                                for more personalized guidance and support.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Recipe recommendations and meal planning assistance.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Priority email support for quicker responses to your
+                                inquiries.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Educational resources and guides to deepen your understanding
+                                of
+                                nutrition and healthy habits.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card-section-bottom">
+
+                        <div class="pricing-card-section-bottom-pricing">
+                            <h2>$474</h2>
+                            <p class="parastyle">/year</p>
+                        </div>
+                        <button class="pricing-card-button">Choose Plan</button>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card-section-top">
+                        <h1>Ultimate Plan</h1>
+                        <p class="parastyle">Now 50% off on Yearly Plan</p>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div>
+                            <p class="section-subheading">All the features included in the Plus Plan.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Unlimited access to video consultations with your dedicated
+                                nutritionist for ongoing support and accountability.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Advanced progress tracking tools to monitor your weight, body
+                                measurements, and fitness goals.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Customized meal plans and recipe suggestions based on your
+                                preferences and nutritional needs.</p>
+                        </div>
+                        <div>
+                            <p class="section-subheading">Priority email and phone support for immediate assistance.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card-subbody section-subheading">
+                        <p class="section-subheading">The Premium Plan is designed for individuals who are committed to
+                            achieving significant results
+                            and require the highest level of support and personalization.</p>
+                    </div>
+                    <div class="pricing-card-section-bottom">
+
+                        <div class="pricing-card-section-bottom-pricing">
+                            <h2>$495</h2>
+                            <p class="parastyle">/year</p>
+                        </div>
+                        <button class="pricing-card-button">Choose Plan</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- pricing table  -->
+        <section class=" pricing-page-wrapper">
+            <div class="pricing-features-wrapper">
+                <div class="pricing-features">
+                    <table>
+                        <thead>
+                            <tr class="table-headings">
+                                <th>
+                                    <div class="t-heading">Features</div>
+                                </th>
+                                <th>
+                                    <div class="t-heading">Free Plan</div>
+                                </th>
+                                <th>
+                                    <div class="t-heading">Free Plan</div>
+                                </th>
+                                <th>
+                                    <div class="t-heading">Free Plan</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Personalized Nutrition Plan</p>
+                                </td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Mobile App Access</p>
+                                </td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Email Support</p>
+                                </td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>One -on One Video Consultations</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Recipe Recommendations and Meal Planning</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Priority Support</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Educational Resources and Guides</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Advanced Progress Tracking Tools</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Customized Meal Plans and Recipe Suggestions</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                            <tr class="tablerow">
+                                <td>
+                                    <p>Phone Support</p>
+                                </td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/crossvector.svg" alt=""></td>
+                                <td><img src="assets/tickvector.svg" alt=""></td>
+
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <!-- faq section  -->
+        <section class="pricing-page-wrapper faq-section">
+            <div class="faq-section-top">
+                <div class="section-heading">FAQ</div>
+                <div class="section-subheading">We address commonly asked questions and provide comprehensive answers
                     to
-                    your needs. Choose from our three plans below and take the first step towards a healthier lifestyle
-                </div>
+                    help you navigate your way
+                    through your nutrition and wellness journey.</div>
             </div>
-        </div>
+            <div class="faq-section-bottom">
+                <div class="faq-section-bottom-left">
+                    <div class="question active">
+                        <div>
+                            <h1>What is personalized nutrition coaching?</h1><button class="expand-icon"><img
+                                    src="assets/plusicon.svg" alt="expand-icon"></button>
+                        </div>
+                        <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a
+                            customized
+                            nutrition plan based on your
+                            unique goals, preferences, and dietary requirements. Our team of experts will work closely
+                            with
+                            you to develop a plan that fits your lifestyle and helps you achieve optimal health and
+                            wellness.</p>
+                    </div>
+                    <div class="question">
+                        <div>
+                            <h1>How can nutrition coaching help me lose weight?</h1><button class="expand-icon"><img
+                                    src="assets/plusicon.svg" alt="expand-icon"></button>
+                        </div>
+                        <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a
+                            customized
+                            nutrition plan based on your
+                            unique goals, preferences, and dietary requirements. Our team of experts will work closely
+                            with
+                            you to develop a plan that fits your lifestyle and helps you achieve optimal health and
+                            wellness.</p>
+                    </div>
+                    <div class="question">
+                        <div>
+                            <h1>Can I still enjoy my favorite foods while on a nutrition plan?</h1><button
+                                class="expand-icon">
+                                <img src="assets/plusicon.svg" alt="expand-icon">
+                            </button>
+                        </div>
+                        <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a
+                            customized
+                            nutrition plan based on your
+                            unique goals, preferences, and dietary requirements. Our team of experts will work closely
+                            with
+                            you to develop a plan that fits your lifestyle and helps you achieve optimal health and
+                            wellness.</p>
+                    </div>
+                    <div class="question">
+                        <div>
+                            <h1>How often will I have contact with my nutritionist?</h1><button class="expand-icon"><img
+                                    src="assets/plusicon.svg" alt="expand-icon"></button>
+                        </div>
+                        <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a
+                            customized
+                            nutrition plan based on your
+                            unique goals, preferences, and dietary requirements. Our team of experts will work closely
+                            with
+                            you to develop a plan that fits your lifestyle and helps you achieve optimal health and
+                            wellness.</p>
+                    </div>
+                    <div class="question">
+                        <div>
+                            <h1>How long will it take to see results?</h1><button class="expand-icon"><img
+                                    src="assets/plusicon.svg" alt="expand-icon"></button>
+                        </div>
+                        <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a
+                            customized
+                            nutrition plan based on your
+                            unique goals, preferences, and dietary requirements. Our team of experts will work closely
+                            with
+                            you to develop a plan that fits your lifestyle and helps you achieve optimal health and
+                            wellness.</p>
+                    </div>
+                    <div class="question">
+                        <div>
+                            <h1>Are the meal plans and recipes provided suitable for vegetarians or vegans?</h1><button
+                                class="expand-icon"><img src="assets/plusicon.svg" alt="expand-icon"></button>
+                        </div>
+                        <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a
+                            customized
+                            nutrition plan based on your
+                            unique goals, preferences, and dietary requirements. Our team of experts will work closely
+                            with
+                            you to develop a plan that fits your lifestyle and helps you achieve optimal health and
+                            wellness.</p>
+                    </div>
+                </div>
+                <div class="faq-section-bottom-right">
+                    <div class="faq-logo"><img src="assets/rightLogo.svg" alt="logo"></div>
+                    <div class="faq-section-bottom-texts">
+                        <div class="faq-section-bottom-texts-heading">Ask your question</div>
+                        <div class="section-subheading">Feel Free to Ask questions on anytime</div>
+                    </div>
+                    <button class="questions-btn pricing-card-button">Ask A Question</button>
+
+                </div>
+
+            </div>
+        </section>
     </section>
-    <section class="pricing-card-section pricing-page-wrapper">
-        <div class="pricing-card-section-top">
-            <div class="pricing-btn-container">
-                <button class="pricing-btn active" id="monthlyBtn" data-tab="monthly">Monthly</button>
-                <button class="pricing-btn" id="yearlyBtn" data-tab="yearly">Yearly</button>
-            </div>
-            <div class="pricing-card-section-top-p">Save 50% on Yearly</div>
-        </div>
-        <div class="pricing-page-cards-wrapper pricing-cards-container">
-            <div class="pricing-card">
-                <div class="pricing-card-section-top">
-                    <h1>Basic Plan</h1>
-                    <p class="parastyle">Up to 50% off on Yearly Plan</p>
-                </div>
-                <div class="pricing-card-body">
-                    <div>
-                        <p class="section-subheading">Personalized nutrition plan tailored to your goals and dietary
-                            preferences.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Access to our mobile app for convenient meal tracking and progress
-                            monitoring.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Email support to address your questions and concerns.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Regular check-ins with a dedicated nutritionist to review your
-                            progress and provide guidance.</p>
-                    </div>
-                </div>
-                <div class="pricing-card-section-bottom">
-
-                    <div class="pricing-card-section-bottom-pricing">
-                        <h2>$49</h2>
-                        <p class="parastyle">/month</p>
-                    </div>
-                    <button class="pricing-card-button">Choose Plan</button>
-                </div>
-            </div>
-            <div class="pricing-card">
-                <div class="pricing-card-section-top">
-                    <h1>Premium Plan</h1>
-                    <p class="parastyle">Up to 50% off on Yearly Plan</p>
-                </div>
-                <div class="pricing-card-body">
-                    <div>
-                        <p class="section-subheading">All the features included in the Basic Plan.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">One-on-one video consultations with your dedicated nutritionist
-                            for more personalized guidance and support.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Recipe recommendations and meal planning assistance.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Priority email support for quicker responses to your inquiries.
-                        </p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Educational resources and guides to deepen your understanding of
-                            nutrition and healthy habits.</p>
-                    </div>
-                </div>
-                <div class="pricing-card-section-bottom">
-
-                    <div class="pricing-card-section-bottom-pricing">
-                        <h2>$79</h2>
-                        <p class="parastyle">/month</p>
-                    </div>
-                    <button class="pricing-card-button">Choose Plan</button>
-                </div>
-            </div>
-            <div class="pricing-card">
-                <div class="pricing-card-section-top">
-                    <h1>Ultimate Plan</h1>
-                    <p class="parastyle">Up to 50% off on Yearly Plan</p>
-                </div>
-                <div class="pricing-card-body">
-                    <div>
-                        <p class="section-subheading">All the features included in the Plus Plan.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Unlimited access to video consultations with your dedicated
-                            nutritionist for ongoing support and accountability.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Advanced progress tracking tools to monitor your weight, body
-                            measurements, and fitness goals.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Customized meal plans and recipe suggestions based on your
-                            preferences and nutritional needs.</p>
-                    </div>
-                    <div>
-                        <p class="section-subheading">Priority email and phone support for immediate assistance.</p>
-                    </div>
-                </div>
-                <div class="pricing-card-subbody section-subheading">
-                    <p class="section-subheading">The Premium Plan is designed for individuals who are committed to
-                        achieving significant results
-                        and require the highest level of support and personalization.</p>
-                </div>
-                <div class="pricing-card-section-bottom">
-
-                    <div class="pricing-card-section-bottom-pricing">
-                        <h2>$99</h2>
-                        <p class="parastyle">/month</p>
-                    </div>
-                    <button class="pricing-card-button">Choose Plan</button>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section class=" pricing-page-wrapper">
-        <div class="pricing-features">
-            <table>
-                <thead>
-                    <tr class="table-headings">
-                        <th>
-                            <div class="t-heading">Features</div>
-                        </th>
-                        <th>
-                            <div class="t-heading">Free Plan</div>
-                        </th>
-                        <th>
-                            <div class="t-heading">Free Plan</div>
-                        </th>
-                        <th>
-                            <div class="t-heading">Free Plan</div>
-                        </th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Personalized Nutrition Plan</p>
-                        </td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Mobile App Access</p>
-                        </td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Email Support</p>
-                        </td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>One -on One Video Consultations</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Recipe Recommendations and Meal Planning</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Priority Support</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Educational Resources and Guides</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Advanced Progress Tracking Tools</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Customized Meal Plans and Recipe Suggestions</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                    <tr class="tablerow">
-                        <td>
-                            <p>Phone Support</p>
-                        </td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/crossvector.svg" alt=""></td>
-                        <td><img src="assets/tickvector.svg" alt=""></td>
-
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </section>
-
-    <!-- faq section  -->
-    <section class="pricing-page-wrapper faq-section">
-        <div class="faq-section-top">
-            <div class="section-heading">FAQ</div>
-            <div class="section-subheading">We address commonly asked questions and provide comprehensive answers
-                to
-                help you navigate your way
-                through your nutrition and wellness journey.</div>
-        </div>
-        <div class="faq-section-bottom">
-            <div class="faq-section-bottom-left">
-                <div class="question active">
-                    <div>
-                        <h1>What is personalized nutrition coaching?</h1><button class="expand-icon"><img
-                                src="assets/plusicon.svg" alt="expand-icon"></button>
-                    </div>
-                    <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a customized
-                        nutrition plan based on your
-                        unique goals, preferences, and dietary requirements. Our team of experts will work closely with
-                        you to develop a plan that fits your lifestyle and helps you achieve optimal health and
-                        wellness.</p>
-                </div>
-                <div class="question">
-                    <div>
-                        <h1>How can nutrition coaching help me lose weight?</h1><button class="expand-icon"><img
-                                src="assets/plusicon.svg" alt="expand-icon"></button>
-                    </div>
-                    <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a customized
-                        nutrition plan based on your
-                        unique goals, preferences, and dietary requirements. Our team of experts will work closely with
-                        you to develop a plan that fits your lifestyle and helps you achieve optimal health and
-                        wellness.</p>
-                </div>
-                <div class="question">
-                    <div>
-                        <h1>Can I still enjoy my favorite foods while on a nutrition plan?</h1><button
-                            class="expand-icon">
-                        <img src="assets/plusicon.svg" alt="expand-icon">
-                        </button>
-                    </div>
-                    <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a customized
-                        nutrition plan based on your
-                        unique goals, preferences, and dietary requirements. Our team of experts will work closely with
-                        you to develop a plan that fits your lifestyle and helps you achieve optimal health and
-                        wellness.</p>
-                </div>
-                <div class="question">
-                    <div>
-                        <h1>How often will I have contact with my nutritionist?</h1><button class="expand-icon"><img src="assets/plusicon.svg"
-                            alt="expand-icon" ></button>
-                    </div>
-                    <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a customized
-                        nutrition plan based on your
-                        unique goals, preferences, and dietary requirements. Our team of experts will work closely with
-                        you to develop a plan that fits your lifestyle and helps you achieve optimal health and
-                        wellness.</p>
-                </div>
-                <div class="question">
-                    <div>
-                        <h1>How long will it take to see results?</h1><button class="expand-icon"><img src="assets/plusicon.svg" alt="expand-icon"
-                            ></button>
-                    </div>
-                    <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a customized
-                        nutrition plan based on your
-                        unique goals, preferences, and dietary requirements. Our team of experts will work closely with
-                        you to develop a plan that fits your lifestyle and helps you achieve optimal health and
-                        wellness.</p>
-                </div>
-                <div class="question">
-                    <div>
-                        <h1>Are the meal plans and recipes provided suitable for vegetarians or vegans?</h1><button class="expand-icon"><img
-                            src="assets/plusicon.svg" alt="expand-icon" ></button>
-                    </div>
-                    <p class="section-subheading faq-p">Personalized nutrition coaching involves creating a customized
-                        nutrition plan based on your
-                        unique goals, preferences, and dietary requirements. Our team of experts will work closely with
-                        you to develop a plan that fits your lifestyle and helps you achieve optimal health and
-                        wellness.</p>
-                </div>
-            </div>
-            <div class="faq-section-bottom-right">
-                <div class="faq-logo"><img src="assets/rightLogo.svg" alt="logo"></div>
-                <div class="faq-section-bottom-texts">
-                    <div class="faq-section-bottom-texts-heading">Ask your question</div>
-                    <div class="section-subheading">Feel Free to Ask questions on anytime</div>
-                </div>
-                <button class="questions-btn pricing-card-button">Ask A Question</button>
-
-            </div>
-
-        </div>
-    </section>
-
     <!-- footer section  -->
     <footer>
         <div class="footer-container">
@@ -433,7 +570,7 @@
                         <li><a class="section-subheading" href="">Team</a></li>
                         <li><a class="section-subheading" href="">Process</a></li>
                         <li><a class="section-subheading" href="pricing.html">Pricing</a></li>
-                        <li><a class="section-subheading" href="">Blog</a></li>
+                        <li><a class="section-subheading" href="blog.html">Blog</a></li>
                         <li><a class="section-subheading" href="">Contact</a></li>
                     </ul>
                 </div>
@@ -466,66 +603,9 @@
             </div>
         </div>
     </footer>
+    <script src="js.js"></script>
     <script>
-        const sidemain = document.getElementById('sidebarmain');
-        const hamburgerbtn = document.getElementById('hamburger');
-        const goToTopBtn = document.getElementById('goToTopBtn');
-        const tabButtons = document.querySelectorAll(".pricing-btn");
-        const tabContents = document.querySelectorAll(".pricing-cards-container");
-        const faqPara = document.querySelectorAll(".faq-p")
-        const expandIcon = document.querySelectorAll(".expand-icon")
-        const questionContainer = document.querySelectorAll(".ques")
-
-        expandIcon.forEach((icon) => {
-            icon.addEventListener('click', () => {
-                // console.log(icon.parentElement.parentElement)
-
-                const parentElem = icon.parentElement.parentElement;
-                parentElem.classList.toggle('active')
-            })
-        })
-
-
-
-        const removeActiveClassBtn = () => {
-            tabButtons.forEach((tabBtn) => {
-                tabBtn.classList.remove("active")
-            })
-        }
-
-        tabButtons.forEach((tab) => {
-            tab.addEventListener("click", () => {
-                removeActiveClassBtn();
-                const targetTab = tab.getAttribute("data-tab");
-                tab.classList.add("active")
-                tabContents.forEach((tabContent) => {
-                    const targetContent = tabContent.getAttribute("data-tab")
-                    if (targetTab === targetContent) {
-                        tabContent.classList.add("active")
-                    }
-                    else {
-                        tabContent.classList.remove("active")
-                    }
-                })
-
-            });
-        });
-
-        hamburgerbtn.addEventListener('click', () => {
-            sidemain.classList.toggle('navslide');
-        })
-        const closeNav = document.getElementById('closenav')
-        closeNav.addEventListener('click', () => {
-            sidemain.classList.toggle('navslide');
-        })
-
-        goToTopBtn.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            })
-        })
-
+      
     </script>
 </body>
 

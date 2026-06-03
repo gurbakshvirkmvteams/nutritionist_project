@@ -239,7 +239,7 @@
     display: flex;
     justify-content: space-between;
     padding: 0 0 40px 0;
-        align-items: center;
+    align-items: center;
 
 }
 
@@ -253,9 +253,11 @@
 .hamburger {
     display: none;
 }
-.closenav-btn{
+
+.closenav-btn {
     cursor: pointer;
 }
+
 .navslide {
     transform: translateX(0px);
     display: initial;
@@ -653,11 +655,13 @@
     gap: 30px;
     padding: 30px 0;
 }
-.pricing-display{
+
+.pricing-display {
     display: none;
 }
+
 .pricing-card {
-    max-width: 512px;
+    /* max-width: 512px; */
     background-color: var(--secondary-bgcolor);
     border: 1px solid var(--light-border);
     padding: 50px;
@@ -692,7 +696,7 @@
 }
 
 .pricing-card-button {
-    max-width: 412px;
+    /* max-width: 412px; */
     background-color: var(--button-bg);
     width: 100%;
     border: none;
@@ -702,6 +706,7 @@
     font-weight: 600;
     cursor: pointer;
     transition: all 0.1s ease;
+    margin: 0 auto;
 }
 
 .pricing-card-button:hover {
@@ -720,28 +725,30 @@
 .pricing-btn {
     border: none;
     border-radius: 6px;
-   color: #4C4C4C;
+    color: #4C4C4C;
     font-size: 18px;
     font-weight: 600;
     padding: 10px 24px;
     cursor: pointer;
     background-color: var(--light-border);
 }
-.pricing-btn.active{
+
+.pricing-btn.active {
     background-color: var(--nav-light-color);
     color: white;
 }
+
 /* .pricing-btn-secondary:active{
     background-color: var(--nav-light-color);
 
 } */
- .pricing-cards-container {
+.pricing-cards-container {
     display: none;
- }
+}
 
- .pricing-cards-container.active {
+.pricing-cards-container.active {
     display: grid;
- }
+}
 
 .footer-container {
     background-color: var(--primary-color);
@@ -833,13 +840,15 @@
     padding: 14px;
     border-radius: 6px;
 }
-.footerplinks{
+
+.footerplinks {
     display: flex;
     gap: 5px;
     align-items: center;
     justify-content: center;
     text-decoration: none;
 }
+
 .footerp {
     color: white;
     font-size: 18px;
@@ -897,7 +906,7 @@
         gap: 80px;
         padding: 100px 0;
     }
-￼	
+
     .main-container {
         max-width: 1280px;
         padding: 0 40px;
@@ -992,9 +1001,10 @@
 }
 
 @media (max-width:1280px) {
-    .main-container{
+    .main-container {
         padding-top: 30px;
     }
+
     .main-nav-section {
         padding-left: 15px;
         padding-right: 15px;
@@ -1002,11 +1012,14 @@
 }
 
 @media (max-width:1024px) {
+    .uppernav-innerbox .nav-para {
+        text-wrap: nowrap;
+    }
+
     .hero-section {
         display: flex;
         flex-direction: column;
         align-items: center;
-        /* padding: 0 auto; */
         width: 100%;
     }
 
@@ -1014,7 +1027,6 @@
         display: grid;
         gap: 30px;
         grid-template-columns: repeat(2, 1fr);
-        /* padding: 40px; */
     }
 
     .blogs-section {
@@ -1050,28 +1062,32 @@
     }
 
     .footer-middle-buttons ul {
-    
-    gap: 16px;
+
+        gap: 16px;
+    }
+
+    .footer-lower-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        gap: 20px;
+    }
 }
-.footer-lower-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    padding: 20px;
-    gap: 20px;
-}
-}
+
 @media (max-width:920px) {
-        .footer-upper-section {
+    .footer-upper-section {
         max-width: 1280px;
         width: 100%;
     }
+
     .footer-logo {
         order: 1;
         /* max-width: 134px; */
     }
-/* 
+
+    /* 
     .footer-logo img {
         max-width: 134px;
     }
@@ -1081,23 +1097,29 @@
         padding: 10px;
         border-radius: 50px;
     } */
-/* 
+    /* 
     .footer-left-buttons {
 
         gap: 5px;
         order: 2;
     } */
- .footer-left-buttons {
+    .footer-left-buttons {
 
         /* gap: 5px; */
         order: 3;
     }
+
     .footer-middle-buttons {
         order: 2;
     }
 }
 
 @media (max-width:768px) {
+
+    .box-uppernav {
+        padding: 10px 5px;
+    }
+
     .main-container {
         padding: 20px 40px;
     }
@@ -1218,11 +1240,12 @@
         gap: 10px;
 
     }
+
     .footer-lower-section-left {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
 
 }
 
